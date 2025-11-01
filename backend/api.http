@@ -1,0 +1,28 @@
+GET http://127.0.0.1:8000/products/ HTTP/1.1
+
+###
+
+POST http://127.0.0.1:8000/products/ HTTP/1.1
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzYxNjYyMTMxLCJpYXQiOjE3NjE2NjE4MzEsImp0aSI6IjQyYWNlMDA5ZGI5NTRiNjk4NjhhZjA4MDM5NGExMDRlIiwidXNlcl9pZCI6MX0.GfZIDuzoxBzay8eZFjTpmtivJBjhRWyoxppwGw2yDKc
+
+{
+    "name":"Television",
+    "price":"20",
+    "stock":2,
+    "description":"You'll experience something magical!"
+}
+
+###
+POST http://127.0.0.1:8000/api/token/ HTTP/1.1
+Content-Type: application/json
+
+{
+    "username": "Tohid",
+    "password": "Tohid52rostami"
+}
+
+###
+
+GET http://127.0.0.1:8000/user-orders/ HTTP/1.1
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzYxNjY0MTc1LCJpYXQiOjE3NjE2NjM4NzUsImp0aSI6Ijk5NjllZTE5ZDJmMjQxMGI4MDY3NTQ4YTA4YzViY2NjIiwidXNlcl9pZCI6MX0.gW8-fLWXIpEELro0umQm9sNs8EA90Sq5dG5OpI-oPX0
