@@ -24,7 +24,7 @@ class productListCreateAPIView(generics.ListCreateAPIView):
     search_fields = ['name','description']
     order_fields = ['name','price','stock']
     pagination_class = PageNumberPagination
-    # pagination_class.page_size = 2
+    pagination_class.page_size = 2
     pagination_class.page_query_param = 'pageNum'
     pagination_class.page_size_query_param = 'size'
     pagination_class.max_page_size = 7
